@@ -1,0 +1,7 @@
+.env
+state.json
+*.png
+__pycache__/
+venv/
+*.pyc
+agent.log
